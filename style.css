@@ -1,0 +1,16 @@
+div{
+    background-color: #c77d88;
+    width: 200px;
+    height: 200px;
+}
+
+span{
+    background-color: #25b788;
+    width: 200px;
+    height: 200px;
+}
+
+.container{
+    display: grid;
+    gap: 1rem;
+}
